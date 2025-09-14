@@ -1,0 +1,51 @@
+# === Flutter & Dart ===
+.dart_tool/
+.packages
+build/
+pubspec.lock          # optional for apps, keep for packages if desired
+flutter_export_environment.sh
+coverage/
+
+# === IDEs & Editors ===
+.idea/
+.vscode/
+*.iml
+
+# === OS Specific ===
+.DS_Store            # macOS
+Thumbs.db            # Windows
+ehthumbs.db
+Icon?
+._*
+
+# === Generated Files ===
+*.g.dart
+*.mocks.dart
+
+# === Platform Builds ===
+android/.gradle/
+android/app/build/
+android/key.properties
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Pods/
+ios/Runner.xcworkspace/
+macos/Flutter/ephemeral/
+linux/build/
+windows/build/
+web/.dart_tool/
+web/.firebase/
+
+# === Hive / Local DB ===
+*.hive
+hive_data/
+
+# === Logs & Temp ===
+*.log
+*.tmp
+
+# === Environment / Secrets ===
+.env
+*.keystore
+*.jks
+key.properties
