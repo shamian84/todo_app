@@ -41,7 +41,7 @@ lib/
 ### 1️ Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/todo_app.git
+git clone https://github.com/shamian84/todo_app.git
 cd todo_app
 ```
 
